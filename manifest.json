@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "LANVIS",
+  "short_name": "LANVIS",
+  "description": "Recordatorios y seguimiento de tu tratamiento para el glaucoma.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F5FC",
+  "theme_color": "#211442",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
